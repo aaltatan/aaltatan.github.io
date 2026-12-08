@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aaltatan.github.io/arapy/sitemap.xml
+Sitemap: https://aaltatan.github.io/jinja-types/sitemap.xml
+Sitemap: https://aaltatan.github.io/pyaggregation/sitemap.xml
+Sitemap: https://aaltatan.github.io/pyargprocessors/sitemap.xml
+Sitemap: https://aaltatan.github.io/pyflowstep/sitemap.xml
+Sitemap: https://aaltatan.github.io/pyformula/sitemap.xml
+Sitemap: https://aaltatan.github.io/pyordering/sitemap.xml
+Sitemap: https://aaltatan.github.io/pyprojection/sitemap.xml
+Sitemap: https://aaltatan.github.io/pyrecords/sitemap.xml
+Sitemap: https://aaltatan.github.io/pyruleset/sitemap.xml
+Sitemap: https://aaltatan.github.io/pyspecification/sitemap.xml
+Sitemap: https://aaltatan.github.io/pyvocabulary/sitemap.xml
+Sitemap: https://aaltatan.github.io/qrbar/sitemap.xml
+Sitemap: https://aaltatan.github.io/retrpy/sitemap.xml
+Sitemap: https://aaltatan.github.io/syriantaxes/sitemap.xml
+Sitemap: https://aaltatan.github.io/typer-swissknife/sitemap.xml

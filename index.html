@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Python libraries for Arabic text, business rules and CLIs · Abdullah Altatan</title>
+  <meta name="description" content="Documentation for small, typed, MIT-licensed Python libraries: Arabic numbers to words, barcodes and labels, Syrian salary tax, the specification pattern, JSON business rules, Typer CLI helpers and more.">
+  <link rel="canonical" href="https://aaltatan.github.io/">
+  <style>
+    :root { color-scheme: light dark; --fg: #1b1f24; --muted: #57606a; --line: #d0d7de; --link: #0b62c4; --bg: #fff; }
+    @media (prefers-color-scheme: dark) {
+      :root { --fg: #e6edf3; --muted: #9aa5b1; --line: #30363d; --link: #58a6ff; --bg: #0f141c; }
+    }
+    body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    main { max-width: 46rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+    h1 { font-size: 1.9rem; margin: 0 0 .5rem; }
+    h2 { font-size: 1.15rem; margin: 2.5rem 0 .5rem; padding-bottom: .35rem; border-bottom: 1px solid var(--line); }
+    p { margin: .5rem 0; }
+    .intro { color: var(--muted); }
+    ul { list-style: none; padding: 0; margin: 0; }
+    li { padding: .6rem 0; border-bottom: 1px solid var(--line); }
+    li:last-child { border-bottom: 0; }
+    a { color: var(--link); text-decoration: none; }
+    a:hover, a:focus-visible { text-decoration: underline; }
+    .name { font-weight: 600; font-family: ui-monospace, "Cascadia Code", Consolas, monospace; }
+    .what { display: block; color: var(--muted); }
+    footer { margin-top: 3rem; color: var(--muted); font-size: .95rem; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Python libraries by Abdullah Altatan</h1>
+  <p class="intro">Small, typed Python libraries that each do one thing well. All are on PyPI, MIT licensed, and documented below.</p>
+
+  <h2>Arabic tools</h2>
+  <ul>
+    <li><a class="name" href="/arapy/">arapy</a><span class="what">Arabic numbers and money to words (تفقيط), digits, normalization, sorting, ordinals and Hijri dates.</span></li>
+    <li><a class="name" href="/qrbar/">qrbar</a><span class="what">Barcodes, QR codes and sticker or label documents (docx, ZPL) from templates.</span></li>
+    <li><a class="name" href="/syriantaxes/">syriantaxes</a><span class="what">Syrian salary income tax, compensation tax and social security.</span></li>
+  </ul>
+
+  <h2>Business rules as composable values</h2>
+  <ul>
+    <li><a class="name" href="/pyspecification/">pyspecification</a><span class="what">The specification pattern: predicates combined with &amp;, | and ~, from Python or JSON.</span></li>
+    <li><a class="name" href="/pyruleset/">pyruleset</a><span class="what">Decision tables: the first branch whose condition matches decides.</span></li>
+    <li><a class="name" href="/pyformula/">pyformula</a><span class="what">Business formulas as composable values, stored as JSON.</span></li>
+    <li><a class="name" href="/pyordering/">pyordering</a><span class="what">Sort orders for lists, SQLAlchemy and Django, from JSON.</span></li>
+    <li><a class="name" href="/pyprojection/">pyprojection</a><span class="what">Choose output fields and export columns.</span></li>
+    <li><a class="name" href="/pyaggregation/">pyaggregation</a><span class="what">Totals, averages and group-by reports in one pass.</span></li>
+    <li><a class="name" href="/pyflowstep/">pyflowstep</a><span class="what">Function pipelines defined in code, JSON or TOML.</span></li>
+    <li><a class="name" href="/pyargprocessors/">pyargprocessors</a><span class="what">Convert raw function arguments into the objects a function wants.</span></li>
+    <li><a class="name" href="/pyvocabulary/">pyvocabulary</a><span class="what">The shared core: registries, JSON Schemas and JSON-path errors.</span></li>
+  </ul>
+
+  <h2>Tools</h2>
+  <ul>
+    <li><a class="name" href="/typer-swissknife/">typer-swissknife</a><span class="what">Typer CLI helpers: command aliases, help banners and extra options.</span></li>
+    <li><a class="name" href="/jinja-types/">jinja-types</a><span class="what">Python type methods as typed Jinja2 filters and tests.</span></li>
+    <li><a class="name" href="/retrpy/">retrpy</a><span class="what">Retry with backoff and fallback, composed with * and +.</span></li>
+    <li><a class="name" href="/pyrecords/">pyrecords</a><span class="what">Read, filter, sort and group Excel or JSON records.</span></li>
+  </ul>
+
+  <footer>
+    Source code on <a href="https://github.com/aaltatan">GitHub</a>.
+  </footer>
+</main>
+</body>
+</html>
